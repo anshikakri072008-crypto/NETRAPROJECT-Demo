@@ -1,2 +1,2 @@
 # NETRAPROJECT-Demo
-this is my first college project
+This is my first college project of full stack.
